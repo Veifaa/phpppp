@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { background: #f5f3ff; color: #242046; font: 16px/1.5 Arial,sans-serif; margin: 0; }
+main { max-width: 900px; margin: auto; padding: 20px; }
+header { background: #fff; padding: 12px 6%; border-bottom: 1px solid #d5d4eb; display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+header a { padding: 10px 0; }
+a { color: #41409a; }
+button { background: #45469e; color: white; border: 0; border-radius: 5px; font: inherit; padding: 10px 15px; cursor: pointer; min-height: 44px; }
+button:hover { background: #33347e; }
+input { font: inherit; border: 1px solid #a4a4b9; border-radius: 4px; padding: 10px; min-height: 44px; max-width: 100%; }
+label { display: block; margin: 8px 0; }
+.box,.card { background: white; border: 1px solid #d5d4eb; padding: 16px; border-radius: 7px; margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(230px,100%),1fr)); gap: 15px; }
+.card h2 { font-size: 19px; margin-top: 0; }
+.msg { color: #175c43; font-weight: bold; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.row label { margin: 0; }
+img { max-width: 100%; }
+@media(max-width:480px){main{padding:12px}.row{align-items:flex-start; flex-direction:column}}
